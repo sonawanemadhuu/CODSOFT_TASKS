@@ -1,0 +1,24 @@
+Exploratory Data Analysis Report
+
+Objective:
+Explore customer data using Python, Pandas, and Matplotlib.
+
+Dataset:
+10 customer records and 6 columns.
+
+Key Findings:
+- Average age: 24.5 years.
+- Average purchase amount: ₹1,870.
+- Highest purchase: ₹2,500.
+- Lowest purchase: ₹1,200.
+- Mumbai has the most customers (4).
+
+Outlier Detection:
+- No Age outliers.
+- Purchase amounts ₹1,200 and ₹2,500 were flagged by the IQR method.
+
+Data Quality:
+No missing values or exact duplicate records.
+
+Conclusion:
+The analysis identified customer distribution, purchase patterns, and unusual values. The findings represent this small sample.

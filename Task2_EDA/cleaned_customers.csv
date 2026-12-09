@@ -1,0 +1,11 @@
+CustomerID,Name,Age,City,PurchaseAmount,JoinDate
+101,Aarav,22.0,Mumbai,1500.0,2025-01-10
+102,Neha,25.0,Thane,2000.0,2025-02-15
+103,Riya,25.0,Mumbai,1200.0,2025-03-20
+104,Aditya,24.0,Pune,1800.0,2025-04-05
+105,Meera,23.0,Thane,1900.0,2025-05-12
+106,Karan,28.0,Mumbai,2500.0,2025-06-18
+107,Neha,25.0,Thane,2000.0,2025-02-15
+108,Arjun,20.0,Mumbai,1700.0,2025-07-22
+109,Pooja,26.0,Pune,2200.0,2025-08-30
+110,Rahul,27.0,Unknown,1900.0,2025-09-14
