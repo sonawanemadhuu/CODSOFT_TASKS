@@ -1,0 +1,25 @@
+CUSTOMER DATA ANALYSIS REPORT
+
+AGE GROUP ANALYSIS
+           count         mean      sum
+Age_Group                             
+18-24          4  1725.000000   6900.0
+25-34          6  1966.666667  11800.0
+35-44          0          NaN      0.0
+45+            0          NaN      0.0
+
+CITY-WISE ANALYSIS
+         count         mean     sum
+City                               
+Mumbai       4  1725.000000  6900.0
+Thane        3  1966.666667  5900.0
+Pune         2  2000.000000  4000.0
+Unknown      1  1900.000000  1900.0
+
+TOP 5 CUSTOMERS BY PURCHASE AMOUNT
+   CustomerID   Name    City  PurchaseAmount
+5         106  Karan  Mumbai          2500.0
+8         109  Pooja    Pune          2200.0
+1         102   Neha   Thane          2000.0
+6         107   Neha   Thane          2000.0
+4         105  Meera   Thane          1900.0
